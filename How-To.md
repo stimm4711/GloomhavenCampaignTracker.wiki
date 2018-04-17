@@ -1,6 +1,6 @@
 ## How to get started
 
-When you start the app the first time you have to open the menu with a swipe from the left or with the menu button on the top left. 
+When you start the app the first time you can open the side menu with a swipe from the left or with the menu button on the top left. 
 
 ## Side menu
 
@@ -15,4 +15,10 @@ This is a list of all characters you created in all parties and characters that 
 
 ### Export / Import Database
 
-I recommend
+I recommend you to export your database frequently. The database is stored to ghcampaigntracker/backup. I plan to let you choose the path with a future update.
+
+### Settings
+
+With the spoilersettings you can choose to hide informations you don't want to see.
+
+You can choose to show the old perk screen in the character details for classes whose perks are already implemented.      
