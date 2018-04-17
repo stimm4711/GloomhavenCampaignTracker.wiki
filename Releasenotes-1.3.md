@@ -7,6 +7,8 @@ You can pick your active characters and then see the calculated scenario level. 
 
 In the partymember- and characterlist you can switch the visibility of retired characters with a new button in the top bar.
 
+![HideRetired](https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/gct_hideRetired.png)
+
 # Textfield for chest content
 
 I have added a textfield for treasure chests to save their content.
