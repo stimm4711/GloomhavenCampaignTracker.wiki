@@ -1,5 +1,6 @@
-### Campaign
-#### World
-#### City
-#### Party
-#### Unlocks
+Campaign
+
+* World
+* City
+* Party
+* Unlocks
