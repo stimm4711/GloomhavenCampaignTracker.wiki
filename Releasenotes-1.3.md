@@ -1,0 +1,24 @@
+# Scenariolevel Calculator
+
+I have added a scenario level calculator on the world screen. There you can see the monsterlevel, the money token value, the trap damage and the bonus experience. 
+You can pick your active characters and then see the calculated scenario level. If you are playing solo, you can set that option and the monsterlevel and trap damage will be increased. Furthermore you can raise and lower the calculated difficulty. 
+
+#  Filter retired characters
+
+In the partymember- and characterlist you can switch the visibility of retired characters with a new button in the top bar.
+
+# Textfield for chest content
+
+I have added a textfield for treasure chests to save their content.
+
+# Lightning Bolts and Sun class perks
+
+I have added the perks of the Lightning Bolts and Sun class and you can select them now like it is already possible for the starting classes
+
+# Changed Layout for large phone displays
+
+Some phones with a high display resolution displayed the app in landscape mode. I have changed the condition when to use the landscape mode.
+
+# Campaignname edit
+
+In an update for version 1.2 I added a pen icon to the top bar in the campaign menu. Tap it to rename your campaign.
