@@ -9,6 +9,8 @@ In the partymember- and characterlist you can switch the visibility of retired c
 
 <img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/gct_hideRetired.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/gct_hideRetired.png" width="200" height="340" />
 
+<img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/gct_showRetired.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/gct_showRetired.png" width="200" height="340" />
+
 # Textfield for chest content
 
 I have added a textfield for treasure chests to save their content.
