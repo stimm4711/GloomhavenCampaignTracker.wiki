@@ -1,6 +1,6 @@
 # Welcome mercenaries of Gloomhaven!
 
-On this sites I'm presenting to you my Android app for the boardgame Gloomhaven, created by Isaac Childres.
+On this sites I'm presenting to you my Android app for the boardgame Gloomhaven.
 
 
 ## Releasenotes
