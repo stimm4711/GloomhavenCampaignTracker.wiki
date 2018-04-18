@@ -3,4 +3,4 @@ Campaign
 * [World](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-World)
 * [City](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-City)
 * [Party](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-Party)
-* Unlocks
+* [Unlocks](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-Unlocks)
