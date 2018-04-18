@@ -12,5 +12,5 @@ Shows the items of each prosperity level. In the tab UL you can add unlocked ite
 
 ## City Events
 
-Working the same like [Road Events]([World](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-World)) .
+Working the same like [Road Events](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-World)) .
 
