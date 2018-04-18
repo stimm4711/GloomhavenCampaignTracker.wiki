@@ -1,5 +1,7 @@
 [Home](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki)
 
+[FAQ](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/FAQ)
+
 ### How To
 
 * [World](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-World)
