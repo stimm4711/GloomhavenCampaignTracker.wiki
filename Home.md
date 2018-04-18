@@ -7,7 +7,7 @@ On this sites I'm presenting to you my Android app for the boardgame Gloomhaven.
 
 [How To](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/How-To)
 
-[FAQ]
+[FAQ](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/FAQ)
 
 ## Releasenotes
 
