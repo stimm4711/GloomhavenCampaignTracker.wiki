@@ -1,4 +1,4 @@
-[Home]
+[Home](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki)
 
 Campaign
 
