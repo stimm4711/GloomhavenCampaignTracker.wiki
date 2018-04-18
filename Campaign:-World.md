@@ -8,7 +8,7 @@ With the - and + buttons you can decrease and increase the difficulty.
 ## Unlocked Scenarios
 
 The first scenario is already unlocked in a new campaign. Set the scenario completed with the checkbox or in the menu that you can open with the three vertical dots. That will automatically unlock the scenarios you can find in the conclusion in the scenario book. If a scenario has an achievement as a requirement you didn't unlock you can find it under unavailable.
-If you gained an achievement that is required to be not completed the scenario is blocked. You can tap on unavailable and blocked scenarios to see their requirements.
+If you gained an achievement that is required to be not completed the scenario is blocked. You can tap on unavailable and blocked scenarios to see their requirements. Achievements are not set automatically.
 
 In the menu you can select the chest icon to open a dialog where you can add scenario treasures with their number and content. 
 
