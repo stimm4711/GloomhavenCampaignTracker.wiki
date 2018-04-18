@@ -3,9 +3,11 @@
 On this sites I'm presenting to you my Android app for the boardgame Gloomhaven.
 
 
-## How To
+## Find help
 
 [How To](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/How-To)
+
+[FAQ]
 
 ## Releasenotes
 
