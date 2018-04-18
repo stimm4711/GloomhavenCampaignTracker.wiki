@@ -8,7 +8,7 @@ Tracks the donations to the Sanctuary of the Great Oak.
 
 ## Item store
 
-Shows the items of each prosperity level. In the tab UL you can add unlocked items (random item designs, unique items, solo scenarios rewards)
+Shows the items of each prosperity level you have access to. In the tab UL you can add unlocked items (random item designs, unique items, solo scenarios rewards)
 
 ## City Events
 
