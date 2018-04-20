@@ -22,14 +22,17 @@ With the orange + button you can add gained global achievements.
 ## Road Events
 
 The app can manage the event decks for you. 
-> Draw card
+
+### Draw card
 
 The dialog shows you the number of the event next event. Find that event in the event deck and play it. 
 Note your decision and the outcome. Close the dialog with one of the two options on the bottom. 
-> Add card
+
+### Add card
 
 Enter the number of event you want to add. You can uncheck shuffle to add the card at the bottom of the deck.
-> Remove card
+
+### Remove card
 
 Remove a card with its number.
 
