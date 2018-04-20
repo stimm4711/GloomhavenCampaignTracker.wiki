@@ -36,6 +36,7 @@ Enter the number of event you want to add. You can uncheck shuffle to add the ca
 
 Remove a card with its number.
 
+### Eventdeck history
 Below the three buttons you find the eventdeck history. The last event is on top of the list. With the orange + button you can add events you played without tracking them in the app. With a long tap on a list item you can move it up and down the list when its border is red.  
 
 With the double arrow icon to right above the history list you can initialize the event deck.   
