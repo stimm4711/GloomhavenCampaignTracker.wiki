@@ -23,11 +23,14 @@ With the orange + button you can add gained global achievements.
 
 The app can manage the event decks for you. 
 > Draw card
+
 The dialog shows you the number of the event next event. Find that event in the event deck and play it. 
 Note your decision and the outcome. Close the dialog with one of the two options on the bottom. 
 > Add card
+
 Enter the number of event you want to add. You can uncheck shuffle to add the card at the bottom of the deck.
 > Remove card
+
 Remove a card with its number.
 
 Below the three buttons you find the eventdeck history. The last event is on top of the list. With the orange + button you can add events you played without tracking them in the app. With a long tap on a list item you can move it up and down the list when its border is red.  
