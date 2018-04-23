@@ -10,7 +10,7 @@ Here you have all informations about your character.
 
 When you get experience points add them to the XP. Next to the textfield you can see how many experience you need for the next level. If XP is higher or equal to what is needed for the next level, you will see an arrow next to the level text, indicating that you can level up when you return to gloomhaven.
 
-You can only check the first unchecked or uncheck the first checked square for checkmarks  
+You can only check the first unchecked or uncheck the first checked square for checkmarks. 
 
 
 ### Items
