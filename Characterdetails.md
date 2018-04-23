@@ -15,8 +15,11 @@ You can only check the first unchecked or uncheck the first checked square for c
 
 ### Items
 
+To add an item to your character, you can use the orange + -Button. Select the items in the dialog and select if you want to buy with the gold of the character or simply add these items (e.g. you've found it in a chest).
 
 ### Abilities
 
+Add abilities with their name, reference number and level.
+You can edit an ability by tapping on it. That opens a dialog, where you can change the
 
 ### Perks
