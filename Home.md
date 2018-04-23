@@ -1,6 +1,6 @@
 # Welcome mercenaries of Gloomhaven!
 
-On this sites I'm presenting to you my Android app for the boardgame Gloomhaven.
+On this sites you can find help for using the campaign tracker and the latest release notes
 
 
 ## Find help
