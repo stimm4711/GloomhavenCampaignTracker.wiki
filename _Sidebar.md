@@ -8,6 +8,7 @@
 * [City](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-City)
 * [Party](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-Party)
 * [Unlocks](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-Unlocks)
+* [Characterdetails](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Characterdetails)
 
 ### Releasenotes
 
