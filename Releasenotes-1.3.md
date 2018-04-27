@@ -15,9 +15,9 @@ In the partymember- and characterlist you can switch the visibility of retired c
 
 I have added a textfield for treasure chests to save their content.
 
-# Lightning Bolts and Sun class perks
+# New class perks
 
-I have added the perks of the Lightning Bolts and Sun class and you can select them now like it is already possible for the starting classes
+I have added the perks of the Lightning Bolts, Sun, Angry Face and Circles class and you can select them now like it is already possible for the starting classes
 
 # Changed Layout for large phone displays
 
