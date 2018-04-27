@@ -13,7 +13,7 @@ If you already created some campaigns your recently loaded campaign will open.
 
 This is a list of all characters you created in all parties and characters that are not part of a party.
 
-### Export / Import Database
+### Backup Database
 
 I recommend you to export your database frequently. The database is stored to ghcampaigntracker/backup. I plan to let you choose the path with a future update.
 
