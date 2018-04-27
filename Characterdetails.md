@@ -1,4 +1,5 @@
 In the Characterdetails you can swipe through the characters and through the character details. 
+To rename or change the class of a character you can longtap on the charactername. 
 
 ### Character
 
@@ -12,6 +13,7 @@ When you get experience points add them to the XP. Next to the textfield you can
 
 You can only check the first unchecked or uncheck the first checked square for checkmarks. 
 
+Below the gold text field you find the personal quest of your character. You can tap the textfield to open a selection dialog for personal quests. If you 
 
 ### Items
 
