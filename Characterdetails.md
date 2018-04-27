@@ -33,3 +33,5 @@ You can edit an ability by tapping on it. Additionally to the properties you ent
 
 ### Perks
 
+If I didn't lock the class of your character, you might have to add the perks at least with their checkbox number.
+But I have already implemented the perks of the starting and some locked classes. You can select their perks from a list. 
