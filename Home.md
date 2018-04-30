@@ -1,7 +1,7 @@
 # Welcome mercenaries of Gloomhaven!
 
 On this sites you can find help for using the campaign tracker and the latest release notes
-
+It is still a work in progress and I will add more informations in the future.
 
 ## Find help
 
