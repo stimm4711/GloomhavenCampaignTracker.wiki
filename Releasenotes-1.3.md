@@ -3,25 +3,25 @@
 I have added a scenario level calculator on the world screen. There you can see the monsterlevel, the money token value, the trap damage and the bonus experience. 
 You can pick your active characters and then see the calculated scenario level. If you are playing solo, you can set that option and the monsterlevel and trap damage will be increased. Furthermore you can raise and lower the calculated difficulty. 
 
-<img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalc.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalc.png" width="200" height="340" />
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalc.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalc.png" width="200" height="340" />
 
-<img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalcCharSelection.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalcCharSelection.png" width="200" height="340" />
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalcCharSelection.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalcCharSelection.png" width="200" height="340" />
 
 #  Filter retired characters
 
 In the partymember- and characterlist you can switch the visibility of retired characters with a new button in the top bar.
 
-<img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_hideRetired.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_hideRetired.png" width="200" height="340" />
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_hideRetired.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_hideRetired.png" width="200" height="340" />
 
-<img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_showRetired.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_showRetired.png" width="200" height="340" />
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_showRetired.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_showRetired.png" width="200" height="340" />
 
 # Textfield for chest content
 
 I have added a textfield for treasure chests to save their content.
 
-<img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewAddTreasureDialog.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewAddTreasureDialog.png" width="200" height="340" />
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewAddTreasureDialog.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewAddTreasureDialog.png" width="200" height="340" />
 
-<img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" width="200" height="340" />
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" width="200" height="340" />
 
 # New class perks
 
