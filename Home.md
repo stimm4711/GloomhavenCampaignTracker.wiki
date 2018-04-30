@@ -13,3 +13,5 @@ It is still a work in progress and I will add more informations in the future.
 
 [Release 1.3](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Releasenotes-1.3)
 
+[Known Issues](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Known-Issues)
+
