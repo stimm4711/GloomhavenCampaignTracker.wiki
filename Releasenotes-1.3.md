@@ -22,6 +22,7 @@ I have added a textfield for treasure chests to save their content.
 <img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewAddTreasureDialog.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewAddTreasureDialog.png" width="200" height="340" />
 
 <img src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" width="200" height="340" />
+
 # New class perks
 
 I have added the perks of the Lightning Bolts, Sun, Angry Face and Circles class and you can select them now like it is already possible for the starting classes
