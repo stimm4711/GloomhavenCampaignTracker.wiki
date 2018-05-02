@@ -4,6 +4,7 @@
 
 ### How To
 
+* [Getting started](https://github.com/stimm4711/GloomhavenCampaignTracker/wiki/How-To)
 * [World](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-World)
 * [City](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-City)
 * [Party](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-Party)
