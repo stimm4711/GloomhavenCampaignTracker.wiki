@@ -1,4 +1,10 @@
-# Scenariolevel Calculator
+# Release 1.3.2
+
+Fixed a bug in the rename character dialog. It showed the wrong class and sometimes crashed on open.
+
+# Release 1.3  
+
+## Scenariolevel Calculator
 
 I have added a scenario level calculator on the world screen. There you can see the monsterlevel, the money token value, the trap damage and the bonus experience. 
 You can pick your active characters and then see the calculated scenario level. If you are playing solo, you can set that option and the monsterlevel and trap damage will be increased. Furthermore you can raise and lower the calculated difficulty. 
@@ -7,7 +13,7 @@ You can pick your active characters and then see the calculated scenario level. 
 
 <img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalcCharSelection.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/ScenarioLevelCalcCharSelection.png" width="200" height="340" />
 
-#  Filter retired characters
+##  Filter retired characters
 
 In the partymember- and characterlist you can switch the visibility of retired characters with a new button in the top bar.
 
@@ -15,7 +21,7 @@ In the partymember- and characterlist you can switch the visibility of retired c
 
 <img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_showRetired.png" data-canonical-src="https://github.com/therealtimmi/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_showRetired.png" width="200" height="340" />
 
-# Textfield for chest content
+## Textfield for chest content
 
 I have added a textfield for treasure chests to save their content.
 
@@ -23,14 +29,14 @@ I have added a textfield for treasure chests to save their content.
 
 <img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Release1.3/NewTreasureListItemdesign.png" width="200" height="340" />
 
-# New class perks
+## New class perks
 
 I have added the perks of the Lightning Bolts, Sun, Angry Face and Circles class and you can select them now like it is already possible for the starting classes
 
-# Changed Layout for large phone displays
+## Changed Layout for large phone displays
 
 Some phones with a high display resolution displayed the app in landscape mode. I have changed the condition when to use the landscape mode.
 
-# Campaignname edit
+## Campaignname edit
 
 In an update for version 1.2 I added a pen icon to the top bar in the campaign menu. Tap it to rename your campaign.
