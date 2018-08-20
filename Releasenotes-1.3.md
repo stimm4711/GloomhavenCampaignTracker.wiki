@@ -12,7 +12,7 @@ Content:
 * Added envelope B content (And my first animation! Heeey!)
 
 Some other things:
-* Changed target version to Android 8.1 (Minimal version is still Android 4.4)
+* Changed target version to Android 8.1 (Minimal version still is Android 4.4)
 * Therefore I needed to change the SQLite packages
 * More round corners
 
