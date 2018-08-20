@@ -14,7 +14,7 @@ Content:
 Some other things:
 * Changed target version to Android 8.1 (Minimal version still is Android 4.4)
 * Therefore I needed to change the SQLite packages
-* More round corners
+* Round corners!
 
 # Release 1.3.2
 
