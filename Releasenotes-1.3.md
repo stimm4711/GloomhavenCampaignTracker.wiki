@@ -1,3 +1,21 @@
+# Release 1.3.3
+
+Bugfixes:
+* Fixed the layout of the class icons on the unlock screen on tablets in portrait mode
+* "Angry Face" class perks fixed
+* You can change the checked state of the "Retired one character" checkbox on the unlocks screen if it doesn't work automatically
+* Made some background improvements on the character details sheets. Should not crash so often anymore.
+* Backup didn't work on Android 4.4
+
+Content:
+* Added the perks of the remaining classes
+* Added envelope B content (And my first animation! Heeey!)
+
+Some other things:
+* Changed target version to Android 8.1 (Minimal version is still Android 4.4)
+* Therefore I needed to change the SQLite packages
+* More round corners
+
 # Release 1.3.2
 
 Fixed a bug in the rename character dialog. It showed the wrong class and sometimes crashed on open.
