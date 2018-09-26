@@ -1,3 +1,9 @@
+# Release 1.3.4
+
+Bugfixes:
+* Fixed the name of item 75
+* Fixed a bug that caused fresh installations to not have the recent added perks
+
 # Release 1.3.3
 
 Bugfixes:
