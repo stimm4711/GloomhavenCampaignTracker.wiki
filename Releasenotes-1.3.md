@@ -1,6 +1,7 @@
 # Release 1.3.5
 Bugfixes:
 * On some devices the app crashed after restoring a backup
+
 Features:
 * Donate button on character sheet to donate 10 gold 
 * Personal quest trackers
