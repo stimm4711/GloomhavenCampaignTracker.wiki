@@ -1,6 +1,7 @@
 # Release 1.3.5
 Bugfixes:
-* On some devices the app crashed after restoring a backup
+* On some devices the app crashed after restoring a backup. 
+If you experienced this issue and your app is not starting anymore, go to the app settings and delete the data of the app. After that it should start again and you can restore the backup.
 
 Features:
 * Donate button on character sheet to donate 10 gold 
