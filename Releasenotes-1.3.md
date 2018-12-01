@@ -1,3 +1,13 @@
+# Release 1.3.11 
+* Renamed scenarios 31 and 54 to the right name
+* Added an icon for the +4 modifier card
+
+# Release 1.3.10
+* Fixed: personal quest counters with checkmarks lost their checked state on selecting another tab
+
+# Releases 1.3.6 - 1.3.9
+* Fixed some bugs that caused crashes and data problems
+
 # Release 1.3.5
 Bugfixes:
 * On some devices the app crashed after restoring a backup. 
