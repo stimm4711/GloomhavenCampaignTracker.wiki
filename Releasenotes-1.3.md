@@ -1,3 +1,10 @@
+# Release 1.3.13
+* Fixed the region of scenario 61
+
+# Release 1.3.12
+* Renamed personal quest 533
+* Renamed global achievement "End of Corruption" 
+
 # Release 1.3.11 
 * Renamed scenarios 31 and 54 to the right name
 * Added an icon for the +4 modifier card
