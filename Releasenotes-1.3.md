@@ -1,3 +1,6 @@
+# Release 1.3.14 - 1.3.18
+* Fixed some typos, missing perks and crashes
+
 # Release 1.3.13
 * Fixed the region of scenario 61
 
