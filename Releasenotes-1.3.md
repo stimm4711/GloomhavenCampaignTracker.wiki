@@ -1,3 +1,6 @@
+# Release 1.3.19
+* Fixed: Perks of starting classes were not available on new installations
+
 # Release 1.3.14 - 1.3.18
 * Fixed some typos, missing perks and crashes
 
