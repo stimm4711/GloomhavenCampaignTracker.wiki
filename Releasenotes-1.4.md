@@ -3,7 +3,7 @@
 ## New Features
 
 * Added images for events, items and personal quests. 
-They are loaded from a git repository, so an active internet connection is needed to see the images. 
+They are loaded from a git repository, so an active internet connection is needed to see the images. You can open the item images by tapping on the item.
 
 ## Bugfixes
 
