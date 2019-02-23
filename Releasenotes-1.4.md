@@ -1,3 +1,15 @@
+# Release 1.4.1
+
+## New Features
+
+* Added the content of envelope x. You can unlock it on the unlocks screen. 
+
+## Bugfixes
+
+* Events layout was not suitable for small displays
+* Added the wound icon to the spellweaver perk with wound
+* Scenario 39 didn't unlock scenario 15. It will be added with this update if you didn't add it already.
+
 # Release 1.4.0
 
 ## New Features
