@@ -1,3 +1,8 @@
+### How can I unlock the X envelope
+I've added the envelope x content in update 1.4.1.
+If you have unlocked envelope x you can press the button on the unlocks screen.
+Be aware that it contains spoilers if you didn't unlock this envelope.
+
 ### Will there be a iOS / Windows version
 That is not planned.
 The invest for an iOS developer account and a mac and an iPhone would be too high.
