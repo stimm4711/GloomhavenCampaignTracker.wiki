@@ -9,6 +9,7 @@
 * Events layout was not suitable for small displays
 * Added the wound icon to the spellweaver perk with wound
 * Scenario 39 didn't unlock scenario 15. It will be added with this update if you didn't add it already.
+* Items that were added to the item store couldn't be selected for a character and disapeared after a restart of the app
 
 # Release 1.4.0
 
