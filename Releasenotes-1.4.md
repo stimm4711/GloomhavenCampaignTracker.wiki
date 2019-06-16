@@ -3,6 +3,7 @@
 ## New Features
 
 * Added the contents of the Forgotten Circles expansion (Diviner class, achievements, scenarios, items). Not included are the sealed envelops
+[Forgotten Circles](https://github.com/stimm4711/GloomhavenCampaignTracker/wiki/Forgotten-Circles)
 
 ## Bugfixes
 
