@@ -1,3 +1,17 @@
+# Release 1.4.2
+
+## New Features
+
+* Added the contents of the Forgotten Circles expansion (Diviner class, achievements, scenarios, items). Not included are the sealed envelops
+
+## Bugfixes
+
+* Fixed a layout problem on small tablet devices (7", like Nexus 7) that made scrolling through lists impossible
+* Fixed a crash on startup
+* On tablets the world and city screens are using the full height now
+* Fixed a typo in perk of speer and triangles class
+
+
 # Release 1.4.1
 
 ## New Features
