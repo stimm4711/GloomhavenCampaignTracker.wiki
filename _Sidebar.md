@@ -10,6 +10,7 @@
 * [Party](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-Party)
 * [Unlocks](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Campaign:-Unlocks)
 * [Characterdetails](https://github.com/therealtimmi/GloomhavenCampaignTracker/wiki/Characterdetails)
+* [Forgotten Circles](https://github.com/stimm4711/GloomhavenCampaignTracker/wiki/Forgotten-Circles)
 
 ### Releasenotes
 
