@@ -1,3 +1,10 @@
+2019.06.17
+
+## Bugfixes
+- Region of scenario 79 is Lingering Swamp
+- Fixed a typo in eventhistoryitem
+- Fixed a crash on startup
+
 # Release 1.4.2
 
 ## New Features
