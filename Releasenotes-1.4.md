@@ -1,6 +1,6 @@
-2019.06.17
 
-## Bugfixes
+
+## (2019.06.17) Bugfixes
 - Region of scenario 79 is Lingering Swamp
 - Fixed a typo in eventhistoryitem
 - Fixed a crash on startup
