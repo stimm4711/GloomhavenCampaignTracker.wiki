@@ -2,7 +2,27 @@
 
 ## New Features
 
+### Selectable abilities
+You can select the abilities for the characters now. The update has migrated your added abilities if you entered the correct reference numbers. You can activate the old characterabilities tab in the settings to compare new and old characterabilities. And you can see the card when you tap on the cardname in the character abilities list and the selection. Thanks to Nick 'Entropy42' Jordan for the cardnames!
 
+### Splashscreen
+The app has a splashscreen now as you might have noticed. 
+
+### Show event deck
+You can look into the event decks when you tap on the eye icon.
+
+### Share backups
+I've changed the backup layout and you can share and delete your backups now.
+
+### Item filters
+I've added item filters to the item shop and the character item screens to filter the items by category.
+
+### Playername in characterlist
+I've added the playername to the characterlist.
+
+## Bugfixes
+- Fixed a layout bug on the unlock screen that prevents unlocking of some classes
+- Changed the appname to Campaign Tracker
 
 ## (2019.06.17) Bugfixes
 - Region of scenario 79 is Lingering Swamp
