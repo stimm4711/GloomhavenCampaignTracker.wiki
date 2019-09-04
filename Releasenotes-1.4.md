@@ -20,9 +20,16 @@ I've added item filters to the item shop and the character item screens to filte
 ### Playername in characterlist
 I've added the playername to the characterlist.
 
+### Changed personal quest counter 525
+Changed the behavior of the quest counter 525. It will count 10 on one press instead of 1. It will round up to the next 10 if it is not a nuber dividable by 10.
+
 ## Bugfixes
 - Fixed a layout bug on the unlock screen that prevents unlocking of some classes
 - Changed the appname to Campaign Tracker
+- Decrase of prosperity didn't work properly
+- Fixed some typos in the personal quest counters
+
+
 
 ## (2019.06.17) Bugfixes
 - Region of scenario 79 is Lingering Swamp
