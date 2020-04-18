@@ -5,14 +5,22 @@
 ### New scenario management
 When you click on a scenario it will open the scenario details view. There is a section with some information about the scenario, the treasures, a notes field and buttons to set the scenario completed / incomplete and a button for casual and lost plays. Furthermore, if you completed a scenario in the scenario list view, the scenario will be sorted by number automatically. In the scenario list and the scenario details you will see how many treasures you can find in a scenario. If you consider this a spoiler, you can deactivate the treasures in the spoiler settings.
 
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_scenariodetails.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_scenariodetails.png" width="200" height="340" />
+
 ### Scenario rewards
 If you completed a scenario and check the box in the scenario list or click the button in the scenario details view you will be asked to enter the rewards. A click on yes will open a new view where you can enter the rewards for each character and other rewards like prosperity, achievements and events without jumping through all the menus. If you click casual/lost in the scenario details it will open a similar view but just for the character rewards.
+
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_scenariorewards.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_scenariorewards.png" width="200" height="340" />
 
 ### Redesign of the event view
 I've changed the design of the events a little bit. Instead of buttons with text there are buttons with symbols now. And there is a new button (the orange one on the result page of the event). You can click it to get to a event rewards menu. Like the scenario rewards view you can enter character and other rewards.
 
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_eventrewards.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_eventrewards.png" width="200" height="340" />
+
 ### Changed backup menu
 I made some changes to backup. I wanted to remove the need of write to storage permission and therefore I moved the backup location to the apps external storage. You will see the path on top of the backup menu. Your old backups are not moved automatically. You can copy and paste them on your phone or you use the new load backup button. It lets you copy a backup from any available location (local on the phone ore cloud shares) to the backup folder. To recover a backup you can click the circle image.
+
+<img src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_backup.png" data-canonical-src="https://github.com/stimm4711/GloomhavenCampaignTracker/blob/master/Images/Wiki/gct_backup.png" width="200" height="340" />
 
 ### Undo reputation unlocks
 Now it is possible to uncheck the reputation unlocks if you accidently unlocked something and after that changed the reputation and you don't meet the condition anymore. All other unlocks can be unchecked already. But for all unlocks you will have to undo what you have unlocked manually.
