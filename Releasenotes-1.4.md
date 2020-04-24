@@ -1,3 +1,14 @@
+# (2020.04.24) Release 1.4.4
+
+## Bugfixes
+
+- Buying items didn't show the gold
+- Loaded Backups didn't work
+- Can't select backups to load
+- Scenario/Event Rewards could exceed limits of prosperity, reputation or experience
+- fixed typo in name of scenario #59
+
+
 # (2020.04.18) Release 1.4.4
 
 ## New Features
