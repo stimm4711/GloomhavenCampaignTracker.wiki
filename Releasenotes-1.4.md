@@ -2,11 +2,15 @@
 
 ## Bugfixes
 
-- Buying items didn't show the gold
+- Selling items didn't show the gold
 - Loaded Backups didn't work
 - Can't select backups to load
+- backup loading didn't work - new backup loading code needs permission again
 - Scenario/Event Rewards could exceed limits of prosperity, reputation or experience
 - fixed typo in name of scenario #59
+- treasurer of scenario 54 was missing
+- fixed app crash on startup
+- fixed app crash on loading image 
 
 
 # (2020.04.18) Release 1.4.4
