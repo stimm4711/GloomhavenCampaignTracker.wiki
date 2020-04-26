@@ -3,7 +3,6 @@
 ## Bugfixes
 
 - Selling items didn't show the gold
-- Loaded Backups didn't work
 - Can't select backups to load
 - backup loading didn't work - new backup loading code needs permission again
 - Scenario/Event Rewards could exceed limits of prosperity, reputation or experience
