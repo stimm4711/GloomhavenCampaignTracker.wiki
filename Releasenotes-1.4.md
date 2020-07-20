@@ -1,3 +1,9 @@
+# (2020.07.20) Release 1.4.4
+
+## Features
+
+- Added Jotl Classes
+
 # (2020.04.26) Release 1.4.4
 
 ## Bugfixes
